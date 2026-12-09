@@ -1,0 +1,106 @@
+{
+  "accuracy": 0.9802,
+  "n_total": 43886,
+  "n_entrenamiento": 35108,
+  "n_prueba": 8778,
+  "clases": [
+    "1",
+    "2",
+    "3",
+    "C",
+    "E"
+  ],
+  "reporte": {
+    "1": {
+      "precision": 0.9847998287304646,
+      "recall": 0.9812286689419796,
+      "f1-score": 0.9830110054493001,
+      "support": 4688.0
+    },
+    "2": {
+      "precision": 0.9821428571428571,
+      "recall": 0.9443990188062142,
+      "f1-score": 0.9629012088370155,
+      "support": 1223.0
+    },
+    "3": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 500.0
+    },
+    "C": {
+      "precision": 0.9641921397379912,
+      "recall": 0.9919137466307277,
+      "f1-score": 0.9778565101860053,
+      "support": 2226.0
+    },
+    "E": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 141.0
+    },
+    "accuracy": 0.9801777170198223,
+    "macro avg": {
+      "precision": 0.9862269651222626,
+      "recall": 0.9835082868757844,
+      "f1-score": 0.9847537448944642,
+      "support": 8778.0
+    },
+    "weighted avg": {
+      "precision": 0.9803137405366711,
+      "recall": 0.9801777170198223,
+      "f1-score": 0.9801426707254542,
+      "support": 8778.0
+    }
+  },
+  "matriz_confusion": [
+    [
+      4600,
+      20,
+      0,
+      68,
+      0
+    ],
+    [
+      54,
+      1155,
+      0,
+      14,
+      0
+    ],
+    [
+      0,
+      0,
+      500,
+      0,
+      0
+    ],
+    [
+      17,
+      1,
+      0,
+      2208,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      141
+    ]
+  ],
+  "features": [
+    "grado_estudios",
+    "entidad",
+    "area_conocimiento",
+    "institucion",
+    "tipo_apoyo",
+    "otros_apoyos",
+    "anio_ingreso",
+    "anios_vigencia",
+    "monto_anual"
+  ]
+}
